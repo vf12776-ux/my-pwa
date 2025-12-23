@@ -1,3 +1,4 @@
+<img width="2255" height="2255" alt="qr-code (16)" src="https://github.com/user-attachments/assets/9f67c5fa-ebc3-4068-afbd-386f585b1b0a" />
 # PWA Трекер Настроения
 
 Простое Progressive Web App для отслеживания ежедневного настроения.
